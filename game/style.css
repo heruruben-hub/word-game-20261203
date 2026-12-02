@@ -1,0 +1,91 @@
+/* Morphway look: warm paper, ink navy, coral highlights, big letter tiles
+   that stay readable when a screenshot is shrunk. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #f6ecd9;
+  color: #1d2a4a;
+}
+.layout {
+  display: flex;
+  gap: 28px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 20px 34px;
+  min-height: 100vh;
+}
+.howto {
+  width: 360px;
+  flex: none;
+  background: #fffaf0;
+  border: 3px solid #1d2a4a;
+  border-radius: 18px;
+  padding: 22px 24px;
+  box-shadow: 6px 6px 0 #1d2a4a;
+}
+.logo { margin: 0; font-size: 44px; letter-spacing: 2px; }
+.tagline { margin: 4px 0 14px; font-style: italic; font-size: 19px; color: #b34a2e; }
+.howto h2 { margin: 16px 0 6px; font-size: 22px; }
+.howto p { margin: 6px 0; font-size: 17.5px; line-height: 1.45; }
+.twist { background: #fdeeda; border-left: 5px solid #e07840; padding: 8px 12px; border-radius: 8px; }
+.example { display: flex; align-items: center; gap: 6px; margin: 12px 0; flex-wrap: wrap; }
+.arrow { font-size: 22px; font-weight: bold; }
+.play { flex: 1; min-width: 0; }
+.stats { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.stat {
+  background: #1d2a4a; color: #fffaf0; border-radius: 999px;
+  padding: 7px 16px; font-size: 18px; font-weight: bold;
+}
+.banner {
+  display: flex; align-items: center; gap: 18px;
+  background: #fffaf0; border: 3px solid #1d2a4a; border-radius: 18px;
+  padding: 16px 22px; box-shadow: 6px 6px 0 #1d2a4a;
+}
+.banner-arrow { font-size: 24px; font-weight: bold; color: #b34a2e; white-space: nowrap; }
+.par { font-size: 18px; margin: 12px 4px; }
+.chain { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 14px; }
+.chain-row { display: flex; align-items: center; gap: 14px; }
+.step-no { width: 52px; text-align: right; font-size: 17px; font-style: italic; color: #6b5a43; }
+.tiles { display: inline-flex; gap: 5px; }
+.tile {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 54px; height: 62px;
+  background: #fffaf0; border: 3px solid #1d2a4a; border-radius: 10px;
+  font-size: 34px; font-weight: bold;
+}
+.tiles.small .tile { width: 34px; height: 40px; font-size: 21px; border-width: 2px; border-radius: 7px; }
+.banner-word .tile { width: 54px; height: 62px; font-size: 36px; }
+.chain.compact { gap: 5px; }
+.chain.compact .tile { width: 44px; height: 48px; font-size: 27px; }
+.tile.changed { background: #ffb25e; }
+.current-tone .tile { background: #cfe4ff; }
+.current-tone .tile.changed { background: #ffb25e; }
+.target-tone .tile { background: #bfe8c0; border-color: #27632e; }
+.feedback {
+  font-size: 21px; line-height: 1.4; min-height: 58px;
+  background: #fffaf0; border: 2px dashed #6b5a43; border-radius: 12px;
+  padding: 12px 16px; margin: 0 0 16px;
+}
+.feedback.good { border-color: #27632e; }
+.feedback.great { border-color: #27632e; background: #e4f5e0; font-weight: bold; }
+.feedback.bad { border-color: #b34a2e; background: #fde8dd; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; }
+.controls input {
+  flex: 1; min-width: 220px; font: inherit; font-size: 26px; letter-spacing: 3px;
+  text-transform: uppercase; padding: 12px 16px;
+  border: 3px solid #1d2a4a; border-radius: 12px; background: #ffffff;
+}
+.controls button {
+  font: inherit; font-size: 20px; font-weight: bold; cursor: pointer;
+  padding: 12px 20px; border: 3px solid #1d2a4a; border-radius: 12px;
+  background: #ffb25e; color: #1d2a4a; box-shadow: 3px 3px 0 #1d2a4a;
+}
+.controls button:hover { background: #ffc07d; }
+#undo, #hint { background: #fffaf0; }
+.end-card {
+  background: #e4f5e0; border: 3px solid #27632e; border-radius: 16px;
+  padding: 14px 20px; margin-bottom: 16px;
+}
+.end-card h2 { margin: 0 0 6px; font-size: 30px; }
+.end-card p { margin: 0; font-size: 19px; }

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morphway — one letter at a time</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="layout">
+  <aside id="howto" class="howto"></aside>
+  <section class="play">
+    <div id="game"></div>
+    <form id="controls" class="controls">
+      <input id="guess" type="text" autocomplete="off" autocapitalize="characters"
+             spellcheck="false" maxlength="8" placeholder="Type the next word">
+      <button id="morph" type="submit">Morph ⏎</button>
+      <button id="undo" type="button">Undo</button>
+      <button id="hint" type="button">Hint −15</button>
+      <button id="next" type="button" hidden>Next level →</button>
+      <button id="restart" type="button" hidden>Play again</button>
+    </form>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
